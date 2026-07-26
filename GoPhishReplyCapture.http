@@ -1,0 +1,6 @@
+@GoPhishReplyCapture_HostAddress = http://localhost:5150
+
+GET {{GoPhishReplyCapture_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
